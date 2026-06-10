@@ -1,0 +1,23 @@
+cat > .gitignore << 'EOF'
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Data files (large datasets)
+data/ModelNet10/
+*.off
+*.xyz
+*.ply
+
+# Outputs (optional: keep only figures if small)
+output/*.png
+!output/composite_figure.png   # keep final figure
+!output/chair_vs_table_spectrum.png
+
+# IDE and OS junk
+.vscode/
+.idea/
+.DS_Store
+EOFModelNet10.zip
+ModelNet10.zip
