@@ -21,6 +21,12 @@ This toolkit demonstrates three powerful geometric signatures that are **provabl
 - **Property**: Eigenvalues are rotation‑invariant (numerical verification: relative diff < 1e-14).
 - **Figure**: Bar chart showing identical eigenvalues under multiple rotations.
 
+## 📦 Dataset: ModelNet10
+All experiments use the **ModelNet10** dataset – a collection of 3D CAD models (chairs, tables, etc.) from Princeton University.
+
+🔗 **Download from Kaggle:**  
+[ModelNet10 - Princeton 3D Object Dataset](https://www.kaggle.com/datasets/balraj98/modelnet10-princeton-3d-object-dataset)
+
 ## Combined Figure
 ![Three‑panel composite](output/composite_figure.png)
 
